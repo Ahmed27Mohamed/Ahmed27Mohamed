@@ -6,7 +6,7 @@
 <br/>  
 <br/> 
 
-#### <div align="start">💻 Junior Mobile Developer with 2+ years of experience building scalable, high-performance apps using Kotlin, Java, MVVM, Jetpack Compose, Room, and Firebase.
+#### <div align="start">💻 Junior Mobile Developer with 3+ years of experience building scalable, high-performance apps using Kotlin, Java, MVVM, Jetpack Compose, Room, and Firebase.
 🚀 Skilled in creating clean, maintainable code with a focus on user-centric design.
 🌍 Experienced in Kotlin Multiplatform (KMP) and Compose Multiplatform (CMP), delivering cross-platform apps for Android, iOS, Web, and Desktop from a single codebase.
 📱 Published multiple apps on Google Play and Amazon Appstore and contributed to open-source projects on GitHub.

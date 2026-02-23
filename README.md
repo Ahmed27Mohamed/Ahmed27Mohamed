@@ -17,40 +17,22 @@
 <br/>  
 
 
-## Languages and Tools 
- 
-<div align="start">  
+##  Core Skills
 
-  <!-- Languages -->
-  <a href="https://www.java.com/" target="_blank">
-    <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" />
-  </a>  
-  <a href="https://kotlinlang.org/" target="_blank">
-    <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" />
-  </a>  
+- MVVM, MVI / Clean Architecture  
+- Jetpack Compose  
+- Kotlin Coroutines & Flow  
+- REST APIs & Firebase & Supabase  
+- Dependency Injection (Koin, Hilt , Dagger)  
+- Local Storage (Room, Data Store , Shared Prefrences)  
+- Git & CI/CD  
 
-  <!-- Platforms -->
-  <a href="https://www.android.com/" target="_blank">
-    <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" />
-  </a>  
-  <a href="https://developer.apple.com/ios/" target="_blank">
-    <img style="margin: 10px" src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="iOS" height="50" />
-  </a>  
+---
 
-  <!-- Cross-Platform & UI Frameworks -->
-  <a href="https://kotlinlang.org/lp/multiplatform/" target="_blank">
-    <img style="margin: 10px" src="https://download.logo.wine/logo/JetBrains/JetBrains-Logo.wine.png" alt="Kotlin Multiplatform" height="50" />
-  </a>  
-  <a href="https://developer.android.com/jetpack/compose" target="_blank">
-    <img style="margin: 10px" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC97Z8BResg5dlPqczsRCFhP6zewWX0X0e7fVPG-G7PuUZwwZVsi9OPoqJYkgqT2h0FI95SsmWzVEgpt8b8HAqFiIxZ98TFtY4lE0b8UrtVJ2HrJebRwl6C9DslsQDl9KnBIrdHS6LtkY/s1600/jetpack+compose+icon_RGB.png" alt="Jetpack Compose" height="50" />
-  </a>  
-
-  <!-- Backend -->
-  <a href="https://firebase.google.com/" target="_blank">
-    <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" />
-  </a>  
-
-</div>
+##  Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,git,github,firebase,ktor,sqlite,figma" />
+</p>
 
 
 <br/>  
